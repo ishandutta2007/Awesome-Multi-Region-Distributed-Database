@@ -48,9 +48,9 @@ The **multi-region distributed database market** is estimated at **$15–20B ARR
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Each badge links to the repo's stargazers page.*
+*Sorted by GitHub_Stars (descending). Each badge links to the repo's stargazers page.*
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | [redis/redis](https://github.com/redis/redis) | <a href="https://github.com/redis/redis/stargazers"><img src="https://img.shields.io/github/stars/redis/redis?style=social&color=white" alt="Stars"/></a> | In-memory data structure store with Redis Cluster for horizontal sharding and active-active geo-replication via Redis Enterprise / CRDB. |
 | [etcd-io/etcd](https://github.com/etcd-io/etcd) | <a href="https://github.com/etcd-io/etcd/stargazers"><img src="https://img.shields.io/github/stars/etcd-io/etcd?style=social&color=white" alt="Stars"/></a> | CNCF graduated distributed key-value store powered by Raft; foundation for Kubernetes, service discovery, and multi-region metadata. |
